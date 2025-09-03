@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      background-color: #fafafa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(to right, #ff512f, #dd2476);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+    }
+    header h1 span {
+      color: #ffd700;
+    }
+    header button {
+      padding: 12px 25px;
+      background: #fff;
+      color: #dd2476;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 25px;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+    header button:hover {
+      background: #ffd700;
+      color: #333;
+    }
+    .about {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .about img {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #dd2476;
+    }
+    .projects {
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .projects div {
+      background: #fff;
+      padding: 25px;
+      width: 260px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .projects div:hover {
+      transform: translateY(-5px);
+    }
+    .projects h3 {
+      color: #dd2476;
+    }
+    .contact {
+      text-align: center;
+      padding: 50px 20px;
+      background: #f7f7f7;
+    }
+    .contact input, .contact textarea {
+      width: 85%;
+      max-width: 420px;
+      margin: 12px auto;
+      padding: 12px;
+      display: block;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    .contact button {
+      padding: 12px 25px;
+      background: #dd2476;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+    .contact button:hover {
+      background: #ff512f;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hi, I'm <span>Thamizharasu</span></h1>
+    <p>A creative student exploring coding & web design! 💻</p>
+    <button>Explore My Projects</button>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <!-- Male avatar (sample placeholder) -->
+    <img src="photo.jpg" alt="Male Avatar" />
+    <p>Hello! I’m a Computer Science student passionate about building cool web projects.  
+       I love experimenting with new technologies and creating clean, modern designs.</p>
+  </section>
+
+  <section class="projects">
+    <div>
+      <h3>Project 1</h3>
+      <p>Modern portfolio website with animations.</p>
+    </div>
+    <div>
+      <h3>Project 2</h3>
+      <p>Interactive quiz game using JavaScript.</p>
+    </div>
+    <div>
+      <h3>Project 3</h3>
+      <p>Personal blog designed with HTML, CSS & Flexbox.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <input type="text" placeholder="Your Name" />
+    <input type="email" placeholder="Your Email" />
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <button>Send Message</button>
+  </section>
+
+</body>
+</html>
